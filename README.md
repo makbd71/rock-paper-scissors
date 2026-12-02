@@ -1,9 +1,13 @@
-# Rock_paper_Scissors_with_python
+# Rock Paper Scissors
 A simple terminal game where you play Rock, Paper, Scissors against the computer.
 
 ## How to play
 1. Run the game:
-   python main.py
+
+   ```
+   python Rock_paper_Scissors.py
+   ```
+
 2. Type 0 for Rock, 1 for Paper, or 2 for Scissors.
 3. The computer picks at random, and the game shows who wins.
 
